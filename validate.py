@@ -26,7 +26,7 @@ def main():
         print("Number of rows:", df.count(), flush=True)
         print("Number of columns:", len(df.columns), flush=True)
         print("\nFirst 5 rows:", flush=True)
-        df.show(5, truncate=False, vertical=True)
+        #df.show(5, truncate=False, vertical=True)
     finally:
         spark.stop()
 
